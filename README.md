@@ -2,6 +2,8 @@
 
 Shader で状態を保持・計算する、VRChatアバター用のルービックキューブです。
 
+![ShaderCube](figure/shader_cube_overview.png)
+
 ## 必要なもの
 
 - Unity 2022.3.22f1
